@@ -1,4 +1,4 @@
-Placeholder - under construction.
+Placeholder - under construction. Tee link placeholders in this doc will eventually be replaced with real links.
 
 Using the Barclay Documentation Utilities
 
