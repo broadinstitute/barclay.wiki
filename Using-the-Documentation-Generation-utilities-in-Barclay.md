@@ -26,8 +26,8 @@ annotated command line arguments used in that class, as well as for any `Command
 There are several points of extensibility for generating Barclay documentation:
 
 * Custom FreeMarker templates.
-* CommandLinePluginDescriptors
 * Custom JavaDoc tags
+* CommandLinePluginDescriptors
 
 ### Custom FreeMarker Templates
 _[To be completed]_
